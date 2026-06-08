@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JKart - Shopping Cart</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        .bg-danger,.card-footer
+        {
+            background:linear-gradient(45deg,black,grey)!important;
+        }
+        img
+        {
+            width:50px !important;
+            height:50px !important;
+            object-fit: cover;
+            border-radius: 5px;
+        }
+        button
+        {
+            transition: 0.3s;
+        }
+        button:hover
+        {
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+
+<body>
+    <nav class="navbar navbar-dark bg-danger">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">JKart</a>
+        </div>
+    </nav>
+
+    <section class="container mt-4">
+        <div class="row">
+            <div class="col">
+                <h2>Products</h2>
+                <p>
+                    Welcome to JKart, a simple shopping cart application built using
+    HTML, CSS, Bootstrap, and JavaScript. Users can view products,
+    increase or decrease quantities, and see the total amount update
+    dynamically.
+                </p>
+                <button class="btn btn-dark">Add to Cart</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="container mt-4">
+        <div class="row">
+            <div class="col">
+                <table class="table table-bordered text-center ">
+                    <thead class="table-dark">
+                        <tr>
+                            <th>Id</th>
+                            <th>Name</th>
+                            <th>Image</th>
+                            <th>Rating</th>
+                            <th>Price</th>
+                            <th>Qty</th>
+                            <th>Total Price</th>
+                        </tr>
+                    </thead>
+                    <tbody id="display-data">
+
+                    </tbody>
+                    
+                </table>
+                <div class="container mt-3">
+    <div class="row">
+        <div class="col text-end">
+            <h4>
+                Total Amount: 
+                <span id="total-amount" class="text-success fw-bold">₹0</span>
+            </h4>
+            <button class="btn btn-success mt-2">
+                Checkout
+            </button>
+        </div>
+    </div>
+</div>
+            </div>
+        </div>
+    </section>
+
+    <!--Script code-->
+    <script src="./cart-display.js">
+    </script>
+</body>
+</html>
